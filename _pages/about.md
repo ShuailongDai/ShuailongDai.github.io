@@ -27,7 +27,7 @@ I am a power systems engineer and researcher with experience spanning academic r
 - 2024.03 - Now,    Engineer,  National Energy System Operator, UK
 - 2020.09 - 2024.3, Ph.D,      University Of Birmingham, UK
 - 2018.09 - 2020.6, MPhil,    China Three Gorges University, China
-- 2014.09 - 2018.6，
+- 2014.09 - 2018.6，Becholar  China Three Gorges University, China
 <br>
 
 
